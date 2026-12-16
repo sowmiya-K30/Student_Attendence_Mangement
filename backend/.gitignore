@@ -1,0 +1,5 @@
+# Keep local secrets and virtual environment out of GitHub
+.env
+.venv/
+__pycache__/
+*.py[cod]

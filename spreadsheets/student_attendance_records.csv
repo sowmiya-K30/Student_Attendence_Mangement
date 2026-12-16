@@ -1,0 +1,41 @@
+﻿Record ID,Student Code,Student Name,Email,Department,Course,Attendance Date,Check-In Time,Status,Remarks
+40,STU-2026-148,Hannah Kim,hannah.kim@edupulse.edu,Computer Science,CS-220 Database Internals,2026-12-15,08:52:00,Present,Sample record
+39,STU-2026-141,Noah Patel,noah.patel@edupulse.edu,Data Science & AI,DS-210 Machine Learning,2026-12-15,,Absent,Sample record
+38,STU-2026-133,Meera Krishnan,meera.k@edupulse.edu,Business Analytics,BA-118 Predictive Modeling,2026-12-15,09:14:00,Late,Sample record
+37,STU-2026-125,Ethan Brooks,ethan.brooks@edupulse.edu,Mechanical Engineering,ME-312 Thermodynamics II,2026-12-15,08:52:00,Present,Sample record
+36,STU-2026-119,Sofia Rodriguez,sofia.r@edupulse.edu,Computer Science,CS-301 Distributed Systems,2026-12-15,,Absent,Sample record
+35,STU-2026-112,Liam Carter,liam.carter@edupulse.edu,Electrical Engineering,EE-204 Digital Signal Proc.,2026-12-15,08:52:00,Present,Sample record
+34,STU-2026-104,Priya Nair,priya.nair@edupulse.edu,Data Science & AI,DS-210 Machine Learning,2026-12-15,08:52:00,Present,Sample record
+33,STU-2026-101,Aarav Sharma,aarav.sharma@edupulse.edu,Computer Science,CS-301 Distributed Systems,2026-12-15,09:14:00,Late,Sample record
+32,STU-2026-148,Hannah Kim,hannah.kim@edupulse.edu,Computer Science,CS-220 Database Internals,2026-12-14,08:52:00,Present,Sample record
+31,STU-2026-141,Noah Patel,noah.patel@edupulse.edu,Data Science & AI,DS-210 Machine Learning,2026-12-14,08:52:00,Present,Sample record
+30,STU-2026-133,Meera Krishnan,meera.k@edupulse.edu,Business Analytics,BA-118 Predictive Modeling,2026-12-14,08:52:00,Present,Sample record
+29,STU-2026-125,Ethan Brooks,ethan.brooks@edupulse.edu,Mechanical Engineering,ME-312 Thermodynamics II,2026-12-14,09:14:00,Late,Sample record
+28,STU-2026-119,Sofia Rodriguez,sofia.r@edupulse.edu,Computer Science,CS-301 Distributed Systems,2026-12-14,08:52:00,Present,Sample record
+27,STU-2026-112,Liam Carter,liam.carter@edupulse.edu,Electrical Engineering,EE-204 Digital Signal Proc.,2026-12-14,08:52:00,Present,Sample record
+26,STU-2026-104,Priya Nair,priya.nair@edupulse.edu,Data Science & AI,DS-210 Machine Learning,2026-12-14,08:52:00,Present,Sample record
+25,STU-2026-101,Aarav Sharma,aarav.sharma@edupulse.edu,Computer Science,CS-301 Distributed Systems,2026-12-14,08:52:00,Present,Sample record
+24,STU-2026-148,Hannah Kim,hannah.kim@edupulse.edu,Computer Science,CS-220 Database Internals,2026-12-13,08:52:00,Present,Sample record
+23,STU-2026-141,Noah Patel,noah.patel@edupulse.edu,Data Science & AI,DS-210 Machine Learning,2026-12-13,,Absent,Sample record
+22,STU-2026-133,Meera Krishnan,meera.k@edupulse.edu,Business Analytics,BA-118 Predictive Modeling,2026-12-13,08:52:00,Present,Sample record
+21,STU-2026-125,Ethan Brooks,ethan.brooks@edupulse.edu,Mechanical Engineering,ME-312 Thermodynamics II,2026-12-13,08:52:00,Present,Sample record
+20,STU-2026-119,Sofia Rodriguez,sofia.r@edupulse.edu,Computer Science,CS-301 Distributed Systems,2026-12-13,,Absent,Sample record
+19,STU-2026-112,Liam Carter,liam.carter@edupulse.edu,Electrical Engineering,EE-204 Digital Signal Proc.,2026-12-13,08:52:00,Present,Sample record
+18,STU-2026-104,Priya Nair,priya.nair@edupulse.edu,Data Science & AI,DS-210 Machine Learning,2026-12-13,08:52:00,Present,Sample record
+17,STU-2026-101,Aarav Sharma,aarav.sharma@edupulse.edu,Computer Science,CS-301 Distributed Systems,2026-12-13,08:52:00,Present,Sample record
+16,STU-2026-148,Hannah Kim,hannah.kim@edupulse.edu,Computer Science,CS-220 Database Internals,2026-12-12,09:14:00,Late,Sample record
+15,STU-2026-141,Noah Patel,noah.patel@edupulse.edu,Data Science & AI,DS-210 Machine Learning,2026-12-12,08:52:00,Present,Sample record
+14,STU-2026-133,Meera Krishnan,meera.k@edupulse.edu,Business Analytics,BA-118 Predictive Modeling,2026-12-12,08:52:00,Present,Sample record
+13,STU-2026-125,Ethan Brooks,ethan.brooks@edupulse.edu,Mechanical Engineering,ME-312 Thermodynamics II,2026-12-12,08:52:00,Present,Sample record
+12,STU-2026-119,Sofia Rodriguez,sofia.r@edupulse.edu,Computer Science,CS-301 Distributed Systems,2026-12-12,08:52:00,Present,Sample record
+11,STU-2026-112,Liam Carter,liam.carter@edupulse.edu,Electrical Engineering,EE-204 Digital Signal Proc.,2026-12-12,09:14:00,Late,Sample record
+10,STU-2026-104,Priya Nair,priya.nair@edupulse.edu,Data Science & AI,DS-210 Machine Learning,2026-12-12,08:52:00,Present,Sample record
+9,STU-2026-101,Aarav Sharma,aarav.sharma@edupulse.edu,Computer Science,CS-301 Distributed Systems,2026-12-12,08:52:00,Present,Sample record
+8,STU-2026-148,Hannah Kim,hannah.kim@edupulse.edu,Computer Science,CS-220 Database Internals,2026-12-11,08:52:00,Present,Sample record
+7,STU-2026-141,Noah Patel,noah.patel@edupulse.edu,Data Science & AI,DS-210 Machine Learning,2026-12-11,,Absent,Sample record
+6,STU-2026-133,Meera Krishnan,meera.k@edupulse.edu,Business Analytics,BA-118 Predictive Modeling,2026-12-11,08:52:00,Present,Sample record
+5,STU-2026-125,Ethan Brooks,ethan.brooks@edupulse.edu,Mechanical Engineering,ME-312 Thermodynamics II,2026-12-11,08:52:00,Present,Sample record
+4,STU-2026-119,Sofia Rodriguez,sofia.r@edupulse.edu,Computer Science,CS-301 Distributed Systems,2026-12-11,,Absent,Sample record
+3,STU-2026-112,Liam Carter,liam.carter@edupulse.edu,Electrical Engineering,EE-204 Digital Signal Proc.,2026-12-11,08:52:00,Present,Sample record
+2,STU-2026-104,Priya Nair,priya.nair@edupulse.edu,Data Science & AI,DS-210 Machine Learning,2026-12-11,09:14:00,Late,Sample record
+1,STU-2026-101,Aarav Sharma,aarav.sharma@edupulse.edu,Computer Science,CS-301 Distributed Systems,2026-12-11,08:52:00,Present,Sample record
